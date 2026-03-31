@@ -14,3 +14,11 @@ li {
   border: whitesmoke 3px solid;
   border-radius: 8px;
 }
+.show {
+  color: red;
+  font-weight: bold;
+  margin: 8px 0;
+}
+.hide {
+  display: none;
+}
